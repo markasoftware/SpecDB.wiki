@@ -11,7 +11,7 @@ You'll need the following before you can get started developing SpecDB:
 1. If you are planning to make changes, you will want to fork the repo before cloning it, so do that. If you just want to set it up locally without making changes, you don't need to do this.
 2. Clone your forked repo. Example command: `git clone https://github.com/myAccountName/SpecDB` (you'd want to run this in terminal/Command Prompt after `cd`'ing to wherever you want it to be).
 3. `cd` into the newly cloned directory: `cd SpecDB`
-4. Switch to development branch: `git branch dev`
+4. Switch to development branch: `git checkout dev`
 5. Install required npm modules: `npm i`
 6. Test that everything is ok: `npm test`. If this fails, try it again. If it still fails, then more likely than not you are running an outdated version of Node.js. If you are using the latest version, open an issue.
 7. Build: `npm run build`
