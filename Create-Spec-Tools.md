@@ -1,3 +1,7 @@
+# Deprecation Warning
+
+The create spec tools turned out to be mostly useless. Almost all parts today are entered "by hand" or with some combination of weird shell commands and copy pasting. PRs to improve the spec creation tools would be awesome!
+
 ## Running
 
 To create a cpu, run `npm run create-cpu`. To create a gpu, run `npm run create-gpu`.
